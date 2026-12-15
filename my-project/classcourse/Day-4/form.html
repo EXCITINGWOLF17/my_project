@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <form>
+        <fieldset>
+            <legend>Login Form</legend>
+            <label for="username">Username:</label><br>
+            <input type="text" placeholder="Enter your username" id="username" name="username" required minlength="3" maxlength="20"><br>
+            <label for="age">Age:</label><br>
+            <input type="number" placeholder="Enter your age" id="age" name="age" required min="0" max="120"><br>
+            <label for="gender">gender</label><br>
+            <input type="radio" id="male" name="gender" value="male" required>
+            <label for="male">Male</label><br>
+            <input type="radio" id="female" name="gender" value="female" required>
+            <label for="female">Female</label><br>
+
+            <label for="email">Email:</label><br>
+            <input type="email" placeholder="Enter your email" id="email" name="email" required><br>
+
+            <label for="password">Password:</label><br>
+            <input type="password" placeholder="Enter your password" id="password" name="password" required><br>
+            
+            <input type="submit" value="login"><br>
+            <label for="reset">Reset Password:</label><br>
+            <input type="reset" id="reset" name="reset"><br>
+
+        </fieldset>
+    </form>
+
+</body>
+
+</html>
